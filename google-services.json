@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1058784101090",
+    "project_id": "arab-true-crimes-mvp",
+    "storage_bucket": "arab-true-crimes-mvp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1058784101090:android:77069cde69fbb731a4d4bb",
+        "android_client_info": {
+          "package_name": "com.arabictruecrimes.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC--sTNISYGoTFaxA7T8UGypTM6aGHe7zE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
